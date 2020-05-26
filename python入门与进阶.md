@@ -8,6 +8,7 @@
 6. 实战应用--爬虫
 <h1 id="1">python的特点</h1>
 1. 简洁，要有pythonic风格。<br/>
-eg：如何交换两个变量？
-
+eg：如何交换两个变量？<br/>
+[如何交换两个变量](https://github.com/emmalkl/python/blob/master/image/001.png)
+<br/>
 2. 易于学习
